@@ -1,2 +1,19 @@
-# SQL-Sample-Repository
-SQL Sample Repository
+# SQL Sample Repository
+
+프로젝트에서 사용한 SQL 예시입니다. 세부 내용은 실제 SQL과 차이가 있을 수 있습니다.
+
+## 폴더 구성
+
+### 1. 운영 관련 SQL
+- 데이터 조회 및 통계 분석
+- API 호출 및 결제 데이터 분석
+- 서비스 운영 관련 쿼리
+
+### 2. ETL 관련 SQL
+- 데이터베이스 스키마 관리
+- 데이터 수집 및 가공
+- 데이터 삽입 및 검증
+
+## 기술 스택
+- PostgreSQL
+- SQL
